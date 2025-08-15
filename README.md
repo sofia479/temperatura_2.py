@@ -1,0 +1,1 @@
+# temperatura_2.py
